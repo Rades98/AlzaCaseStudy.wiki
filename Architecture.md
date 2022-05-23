@@ -22,9 +22,11 @@ Clean architecture is a category of software design pattern for software archite
       1. Endpoints
       2. Middleware
       3. Extensions
+## Core 
+Is the centre of design.
 
 ###  Domain layer
-This and application layers are the centre of design. Domain are only objects (entities), which we want to store in same storage (f.e. sql server) Here is no logic applied, these are only recipes how should stored data look like.
+Domain are only objects (entities), which we want to store in same storage (f.e. sql server) Here is no logic applied, these are only recipes how should stored data look like.
 
 ### Application layer
 Application layer tells us how should communication between core and the rest of application should look like. So here we have some interfaces whose implementation makes application functionalitz logic. But yet this layer doesn't know how those work. There are only interfaces, whose tell that here are some data.
