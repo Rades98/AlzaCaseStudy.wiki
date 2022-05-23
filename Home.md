@@ -1,1 +1,1 @@
-Welcome to the AlzaCaseStudy wiki!
+Here you can obtain more information about this solution. Why is used some technique/pattern, something about its implementation and how to use this API properly. 
