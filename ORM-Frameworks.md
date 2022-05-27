@@ -1,6 +1,8 @@
 Dapper is literally much faster than Entity Framework Core considering the fact that there are no bells and whistles in Dapper. It is a straight forward Micro ORM that has minimal features as well. It is always up to the developer to choose between these 2 Awesome Data Access Technologies. This does not mean that Entity Framework Core is any slower. With every update, the performance seems to be improving as well. Dapper is heaven for those who still like to work with RAW Queries rather than LINQ with EFCore.
 
 # Entity Framework core
+## Migrations
+
 ## Advantages
 * Entity Framework allows you to create a model by writing code or using boxes and lines in the EF Designer and generate a new database.
 * You can write code against the Entity Framework, and the system will automatically produce objects for you as well as track changes on those objects and simplify the process of updating the database.
