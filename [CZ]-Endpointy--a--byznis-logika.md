@@ -10,7 +10,7 @@
 | HTTP Verb  | Cesta | Popis |
 | ------------- | ------------- | ------------- |
 | GET  | orders{userId} | Dotažení všech objednávek pro uživatele |
-| POST  | orders{userId}  | Vytvoření nové objednávky |
+| PUT | orders{userId}  | Vytvoření nové objednávky |
 | PATCH | orders{Id, OrderStatusId} | Změna stavu objednávky |
 | DELETE | orders{Id} | Zrušení objednávky |
 
