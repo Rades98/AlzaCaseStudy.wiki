@@ -9,8 +9,9 @@
 
 | HTTP Verb  | Cesta | Popis |
 | ------------- | ------------- | ------------- |
-| GET  | orders{userId} | Dotažení všech objednávek pro uživatele |
-| PUT | orders{userId}  | Vytvoření nové objednávky |
+| GET  | orders | Dotažení všech objednávek pro uživatele |
+| GET  | orders{statusId} | Dotažení všech objednávek pro uživatele, které mají odpovídající status |
+| PUT | orders  | Vytvoření nové objednávky |
 | PATCH | orders{Id, OrderStatusId} | Změna stavu objednávky |
 | DELETE | orders{Id} | Zrušení objednávky |
 
