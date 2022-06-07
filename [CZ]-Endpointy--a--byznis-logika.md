@@ -58,6 +58,7 @@ Tato tabulka obsahuje vše potřebné pro náhledovou kartu produktu.
 | ------------- | ------------- | ------------- |
 | GET  | productDetails | Dotažení všech produktů |
 | GET  | productDetails{categoryId, sub} | Dotažení všech produktů podle kategorie případně i subkategorie |
+| PATCH | productDetails{Id, newDesc} | Částečný update - změna popisu |
 
 ## ProductDetailInfos
 Obsahuje detailní popis produktu pro kartu produktu a JSON formátované parametry produktu
