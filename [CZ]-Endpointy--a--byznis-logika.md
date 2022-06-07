@@ -75,7 +75,6 @@ Enum produktových kategorií - needitovatelné (napevno v DB, přidání jedin�
 | ------------- | ------------- | ------------- |
 | GET  | productCategories | Dotažení všech produktových kategorií - nejlépe formou stromu v JSON formátu |
 | GET  | productCategories{Id} | Dotažení všech podkategorií pro kategorii specifikovanou ID - nejlépe formou stromu v JSON formátu |
-| GET  | productCategories{Id, level} | viz. předchozí s možností úrovně zanoření potomků |
 
 
 # Uživatelé
