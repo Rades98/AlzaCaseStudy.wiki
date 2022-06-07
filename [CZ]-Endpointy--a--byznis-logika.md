@@ -41,10 +41,29 @@ Z db se načte poslední číslo objednávky a inkrementuje se jeho hodnota, pok
 Do budoucna by možná bylo vhodné vytvořit tabulku s kódy produktů, jenž byly ve zrušené objednávce, pro možnost zakoupení znovu.
 
 # Produkty
-.... todo popis
-## Endpointy
+Produkt jako takový je popsán ve třech tabulkách. 
 
-[GET] products{categoryId}
+## Products
+Zde je pouze ID produktu, bylo by vhodné přidat také sériové číslo a Id detailu. Tato logika zajišťuje to, že je zbytečné mít milion stejných záznamů s ruzným ID. 
+
+## ProductDetails
+Tato tabulka obsahuje vše potřebné pro náhledovou kartu produktu. 
+* ImgUrl - náhledový obrázek (měl by být uložen na nějakém dostupném místě pro web)
+* Name - název
+* Price - cena
+* Description - popis
+* ProductCategoryId - Id kategorie
+
+| HTTP Verb  | Cesta | Popis |
+| ------------- | ------------- | ------------- |
+| GET  | productDetails | Dotažení všech produktů |
+| GET  | productDetails{categoryId, sub} | Dotažení všech produktů podle kategorie případně i subkategorie |
+
+## ProductDetailInfos
+Obsahuje detailní popis produktu pro kartu produktu a JSON formátované parametry produktu
+| HTTP Verb  | Cesta | Popis |
+| ------------- | ------------- | ------------- |
+| GET  | productDetailInfos{Id} | Dotažení detailních informací pro zvolený produkt |
 
 # Produktové kategorie
 Enum produktových kategorií - needitovatelné (napevno v DB, přidání jedině pomocí migrace s updatem balíčku)
