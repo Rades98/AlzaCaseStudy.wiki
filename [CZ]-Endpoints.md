@@ -9,3 +9,15 @@
 ## Endpointy
 
 [GET] products{categoryId}
+
+# Produktové kategorie
+.... todo popis
+## Endpointy
+
+[GET] productCategories
+
+# Uživatelé
+..todo popis
+
+## Endpointy
+
