@@ -41,6 +41,20 @@ Z db se načte poslední číslo objednávky a inkrementuje se jeho hodnota, pok
 
 Do budoucna by možná bylo vhodné vytvořit tabulku s kódy produktů, jenž byly ve zrušené objednávce, pro možnost zakoupení znovu.
 
+## Položky objednávek
+* Id - Id
+* OrderId - Id objednávky
+* ProductId - Id produktu
+
+Přidání a odebrání produktů z objednávek probíhá tak, že se vytvoří záznam v této tabulce. V případě, že se objednávka zruší, musí se všechny záznamy pro danou objednávku z této tabulky smazat, neboť i na základě této tabulky se určuje kapacita zboží na skladu.
+
+### Endpointy
+| HTTP Verb  | Cesta | Popis |
+| ------------- | ------------- | ------------- |
+| PUT | orderItem{productCode} | Přidá položku do objednávky |
+| DELETE| orderItem{productCode} | Odebere položku z objednávky |
+
+
 # Produkty
 Produkt jako takový je popsán ve třech tabulkách. 
 
@@ -55,6 +69,7 @@ Tato tabulka obsahuje vše potřebné pro náhledovou kartu produktu.
 * Description - popis
 * ProductCategoryId - Id kategorie
 
+### Endpointy
 | HTTP Verb  | Cesta | Popis |
 | ------------- | ------------- | ------------- |
 | GET  | productDetails | Dotažení všech produktů |
@@ -63,6 +78,7 @@ Tato tabulka obsahuje vše potřebné pro náhledovou kartu produktu.
 
 ## ProductDetailInfos
 Obsahuje detailní popis produktu pro kartu produktu a JSON formátované parametry produktu
+### Endpointy
 | HTTP Verb  | Cesta | Popis |
 | ------------- | ------------- | ------------- |
 | GET  | productDetailInfos{Id} | Dotažení detailních informací pro zvolený produkt |
