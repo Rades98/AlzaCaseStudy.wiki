@@ -1,9 +1,9 @@
 # Objednávky
-Id
-OrderCode = kód použitelný jako var. symbol
-Totla - celková cena
-UserId - Id uživatele
-OrderStatusId - stav objednávky
+* Id
+* OrderCode = kód použitelný jako var. symbol
+* Total - celková cena
+* UserId - Id uživatele
+* OrderStatusId - stav objednávky
 
 ## Endpointy
 
