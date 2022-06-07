@@ -30,7 +30,15 @@ Z db se načte poslední číslo objednávky a inkrementuje se jeho hodnota, pok
 | Canceled | Zrušeno | Objednávka byla zrušena - čas uvolnit zboží, jenž bylo rezervováno pro objednávku |
 | New | Nová | Nová objednávka, kdy se ještě může přidat další zboží |
 
+### Životní cyklus objednávky
+1. Objednávka se vytvoří zavoláním endpointu - stav "New"
+2. Postupně se do tabulky OrderItems přidávají položky košíku (Id objednávky a zboží) - s prvním přidáním se mění stav na "Created"
+3. Jakmile se v košíku přejde k platbě, stav se musí změnit na "WaitingForPayment"
+4. Po obdržení platby se změní na "InExpedition"
+5. Při předání na "Delivered"
+6. V případě zrušení objednávky se stav mění na Canceled (v tomto případě se mažou záznamy z OrderItems pro Id objednávky)
 
+Do budoucna by možná bylo vhodné vytvořit tabulku s kódy produktů, jenž byly ve zrušené objednávce, pro možnost zakoupení znovu.
 
 # Produkty
 .... todo popis
