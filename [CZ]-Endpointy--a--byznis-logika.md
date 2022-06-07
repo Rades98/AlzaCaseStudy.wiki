@@ -1,6 +1,6 @@
 # Objednávky
-* Id
-* OrderCode = kód použitelný jako var. symbol
+* Id - Unikátní identifikátor - časem by bylo vhodné nahradit OrderCode
+* OrderCode - kód použitelný jako var. symbol
 * Total - celková cena
 * UserId - Id uživatele
 * OrderStatusId - stav objednávky
