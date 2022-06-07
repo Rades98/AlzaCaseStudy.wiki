@@ -47,10 +47,16 @@ Do budoucna by možná bylo vhodné vytvořit tabulku s kódy produktů, jenž b
 [GET] products{categoryId}
 
 # Produktové kategorie
-.... todo popis
+Enum produktových kategorií - needitovatelné (napevno v DB, přidání jedině pomocí migrace s updatem balíčku)
+
 ## Endpointy
 
-[GET] productCategories
+| HTTP Verb  | Cesta | Popis |
+| ------------- | ------------- | ------------- |
+| GET  | productCategories | Dotažení všech produktových kategorií - nejlépe formou stromu v JSON formátu |
+| GET  | productCategories{Id} | Dotažení všech podkategorií pro kategorii specifikovanou ID - nejlépe formou stromu v JSON formátu |
+| GET  | productCategories{Id, level} | viz. předchozí s možností úrovně zanoření potomků |
+
 
 # Uživatelé
 ..todo popis
