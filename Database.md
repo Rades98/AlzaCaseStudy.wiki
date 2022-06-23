@@ -1,7 +1,7 @@
 Well, I am not good at this stuff, but I am trying to do my best and once it all will be better performed to obtain the fastest result. But not today.
 
 # DB ER diagram
-![image](https://user-images.githubusercontent.com/37796889/175302154-2508aef8-6724-426e-9b5d-644604727ce9.png)
+![image](https://user-images.githubusercontent.com/37796889/175302268-1e65e920-24f9-4904-8f86-b6183e0b2a6b.png)
 
 # Orders
 ## Order details
