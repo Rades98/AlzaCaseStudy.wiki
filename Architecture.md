@@ -87,3 +87,30 @@ By contrast, clients and servers in Common Object Request Broker Architecture (C
 
 The restrictions imposed by HATEOAS decouple client and server. This enables server functionality to evolve independ
 
+## My implementation
+In this project I am using RadesSoft.HAteoasMaker which I have created to handle all the stuff. 
+There is attribute called HateoasResponse and is used as you can see in code bellow
+
+``` cs
+[HateoasResponse("user_login", nameof(LoginUserAsync), 1)]
+public async Task<ActionResult<UserLoginResponse>> LoginUserAsync(User user, CancellationToken cancellationToken = default)
+```
+
+Where first argument is name of method for hateoas response, second one is name of caller method to generate all the stuff generically and the last one is version number.
+By using this attribute is endpoint registered to collection which is then used to create response in controller like:
+
+``` cs
+   result.Links = HateoasMaker.GetByNames(
+      new Dictionary<string, string?>
+      {
+         { nameof(OrdersController.GetOrdersAsync), "onMyOrdersClick" },
+	 { nameof(OrdersController.GetOrdersFilteredAsync), "onCartClick" },
+	 { nameof(ProductDetailsController.GetProductDetailsPaginatedAsync), "loadProductCards" },
+	 { nameof(ProductDetailsController.GetProductDetailByIdAsync), "onProductClick" },
+      }, Url.ActionContext.HttpContext.GetRequestedApiVersion()?.MajorVersion ?? 1);
+```
+
+Here we have to make dictionary where keys are endpoints to add and values are optional methed names to links. 
+Result object must contain value of type List<HateoasResponse>, or there can be used some other approach, more like hack like.. This is how it is supposed to be used. 
+
+There are extension methods too, to fill data to placeholders of links. Method is called ReplaceInLink(...params...) and can be used with up to 5 replace values (new, old), or there is another approach with Dictionary<string, string> to replace more than 5 values at once.
