@@ -27,3 +27,28 @@ Developers can also re-use code, migrating it to new projects.
 Tests will not uncover every bug.
 Unit tests only test sets of data and its functionality—it will not catch errors in integration.
 More lines of test code may need to be written to test one line of code—creating a potential time investment.
+
+# Shouldly
+
+Shouldly is an open source library that has its home on [GitHub](https://github.com/shouldly/shouldly) and is easily installable via [NuGet](https://www.nuget.org/packages/Shouldly/).
+
+It doesn't replace the existing testing framework so, for example, it would be installed into your existing NUnit or xUnit.net test project. Once the NuGet package is installed and the relevant Shouldly using statement is added, asserts can now be written in the Shouldly style.
+
+Shouldly does not have to replace all of the asserts in an existing test project, they can be introduced gradually into existing test suites and can live alongside other tests that use the built-in assert API from the underlying testing framework.
+
+## Installation
+Shouldly can be [found here on NuGet](https://www.nuget.org/packages/Shouldly/) and can be installed by copying and pasting the following command into your Package Manager Console within Visual Studio (Tools > NuGet Package Manager > Package Manager Console).<br/>
+`Install-Package Shouldly`
+
+## Pros
+* Disambiguates expected and actual values<br>
+
+``` cs 
+   Assert.Equal(result, 3); OR Assert.Equal(3, result); vs result.ShouldBe(3); 
+``` 
+
+* Produces fluently readable code
+ `Assert.NotEmpty() Failure` vs ` Shouldly.ShouldAssertException : model should not be empty but was`
+
+## Custom extensions
+Shouldly extension methods class should be provided with `[ShouldlyMethods]` attribute, as can be seen in [Shouldly repo](https://github.com/shouldly/shouldly/blob/ea5739a3859627d4112723c1ddab557d1b842e1b/src/Shouldly/Internals/ShouldlyCoreExtensions.cs), final error messages are provided the same way as normally.
