@@ -97,7 +97,6 @@ Enum produktových kategorií - needitovatelné (napevno v DB, přidání jedin�
 # Uživatelé
 ..todo popis
 
-## Endpointy
 ## Aktuální diagram
 ![image](https://user-images.githubusercontent.com/37796889/188330131-d3bb42f3-3bf7-468b-8b2b-cc00a537238d.png)
 
