@@ -88,7 +88,7 @@ Enum produktových kategorií - needitovatelné (napevno v DB, přidání jedin�
 
 ## Endpointy
 
-| HTTP Verb  | Cesta | Popis |
+| HTTP Verb  | Cesta | Popis | Kdy? |
 | ------------- | ------------- | ------------- | ------------- |
 | GET  | productCategories | Dotažení všech produktových kategorií | První načtení navigace viditelné na webu |
 | GET  | productCategories{Id} | Dotažení všech podkategorií pro kategorii specifikovanou ID | Načítání subkategorií po rozkliknutí |
