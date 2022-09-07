@@ -98,5 +98,5 @@ Enum produktových kategorií - needitovatelné (napevno v DB, přidání jedin�
 ..todo popis
 
 ## Aktuální diagram
-![image](https://user-images.githubusercontent.com/37796889/188330131-d3bb42f3-3bf7-468b-8b2b-cc00a537238d.png)
+![image](https://user-images.githubusercontent.com/37796889/188972213-da647398-534a-480e-bf5b-3fb69d81585a.png)
 
